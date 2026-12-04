@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bucktane — Coming soon</title>
+<meta name="description" content="Something new is taking shape. We're building Bucktane. Check back soon to see what's next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#0E0F11;color:#F2F2F0;font-family:Inter,system-ui,sans-serif}
+.bar{height:4px;background:#C8201A}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:'Barlow Semi Condensed',Inter,sans-serif;font-style:italic;font-weight:800;font-size:26px;letter-spacing:.04em;text-transform:uppercase}
+.brand span{color:#C8201A}
+a{color:#FF5A4E}a:hover{color:#FF8A80}
+.navlink{font-size:15px;font-weight:500;text-decoration:none;padding:12px 4px}
+main{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:56px;padding-top:32px;padding-bottom:80px}
+.logo{flex:0 1 400px;width:100%;max-width:400px;height:auto;border-radius:50%}
+.copy{flex:1 1 380px;max-width:560px;display:flex;flex-direction:column;gap:24px}
+.tick{width:56px;height:4px;background:#C8201A;transform:skewX(-20deg)}
+h1{margin:0;font-family:'Barlow Semi Condensed',Inter,sans-serif;font-style:italic;font-weight:800;font-size:clamp(2.75rem,6vw,4.5rem);line-height:1.02;text-transform:uppercase}
+p{margin:0;font-size:1.1875rem;line-height:1.6;color:#B9BCC2;max-width:480px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 28px;border-radius:6px;background:#C8201A;color:#fff;font-size:15px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+.btn:hover{background:#A81A15;color:#fff}
+.email{font-size:15px;color:#B9BCC2}
+footer{border-top:1px solid #2A2D33;font-size:14px;color:#9A9EA6}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<header class="wrap">
+  <div class="brand">Buck<span>tane</span></div>
+  <a class="navlink" href="mailto:info@bucktane.com">Contact us</a>
+</header>
+<main class="wrap">
+  <img class="logo" src="Bucktane-logo.jpg" width="800" height="800" alt="Bucktane logo: Small Town. Full Throttle. North Carolina">
+  <div class="copy">
+    <div class="tick"></div>
+    <h1>Something new is taking shape.</h1>
+    <p>We’re building Bucktane. Check back soon to see what’s next.</p>
+    <div class="cta">
+      <a class="btn" href="mailto:info@bucktane.com">Contact us</a>
+      <span class="email">info@bucktane.com</span>
+    </div>
+  </div>
+</main>
+<footer class="wrap">© 2026 Bucktane</footer>
+</body>
+</html>
